@@ -1,0 +1,23 @@
+{
+  "name": "blockforge-block-puzzle-arcade",
+  "version": "5.0.0",
+  "private": true,
+  "type": "module",
+  "license": "UNLICENSED",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest run"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "autoprefixer": "^10.4.19",
+    "jsdom": "^24.0.0",
+    "postcss": "^8.4.38",
+    "tailwindcss": "^3.4.1",
+    "vite": "^5.1.6",
+    "vitest": "^1.6.0"
+  },
+  "description": "BlockForge is a focused block puzzle arcade with drag placement, line clearing, challenges, rankings, achievements and clear light/dark themes."
+}
