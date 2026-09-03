@@ -45,3 +45,7 @@ npm run preview
 
 ## Data
 Progress is intentionally stored in browser localStorage. There is no account backend and no secret data is required to run the application.
+
+## Interaction update
+- Drag-and-drop block placement for mouse and touch input.
+- Click placement remains available as an accessible fallback.
