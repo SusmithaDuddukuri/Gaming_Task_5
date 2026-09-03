@@ -49,3 +49,6 @@ Progress is intentionally stored in browser localStorage. There is no account ba
 ## Interaction update
 - Drag-and-drop block placement for mouse and touch input.
 - Click placement remains available as an accessible fallback.
+
+## Theme update
+- The interface intentionally supports only Dark and Light modes.
