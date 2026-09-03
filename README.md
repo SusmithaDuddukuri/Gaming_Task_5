@@ -52,3 +52,6 @@ Progress is intentionally stored in browser localStorage. There is no account ba
 
 ## Theme update
 - The interface intentionally supports only Dark and Light modes.
+
+## Help update
+- Added How to play and About navigation pages.
