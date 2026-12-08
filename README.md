@@ -1,57 +1,34 @@
-# BlockForge — Logic Puzzle Arcade
+# WordWise — Knowledge Word Puzzle Arcade
 
-BlockForge is a browser puzzle arcade centered on a playable signal-routing puzzle. Tap tiles to rotate their paths, connect the source to the target, and finish with as few moves and seconds as possible.
-
-## Features
-- Campaign with 24 progressively harder rooms
-- Daily Shift and Endless modes
-- Real puzzle board with rotation, connectivity validation, score, stars and timer
-- Undo, hint and restart controls
-- Local progress: callsign, level, best score, coins, streak, stars and hints
-- Player, Host and Moderator profile roles
-- Rankings, achievements and player statistics
-- Four appearance themes and sound preference
-- Responsive desktop/tablet/mobile layout
-- Hand-authored inline SVG interface icons and geometric puzzle artwork
-- No credentials, API keys, private data or third-party proprietary assets
-
-## Install
-
-```bash
-npm install
-```
+WordWise is a browser-based word puzzle game designed to combine short competitive sessions with useful learning. Players solve clue-based questions and word scrambles across science, technology, history, geography, nature, mathematics and other subjects.
 
 ## Run
 
 ```bash
+npm install
 npm run dev
 ```
 
-Open the local Vite URL shown in the terminal.
+Vite serves the application locally. The app stores player progress in browser local storage and does not require an external account or API key.
 
-## Production build
+## Game modes
 
-```bash
-npm run build
-npm run preview
-```
+- **Clue Sprint** — solve five knowledge questions.
+- **Word Scramble** — rebuild useful terms from mixed letters.
+- **Daily Five** — a timed short session.
+- **Learn** — browse concise facts attached to game topics.
 
 ## Controls
-- Mouse/touch: tap a puzzle tile to rotate it clockwise.
-- Undo: revert the last move.
-- Hint: automatically nudges a tile and consumes one hint.
-- Restart: creates a fresh board for the current room.
-- Leave: returns to the arcade home.
 
-## Data
-Progress is intentionally stored in browser localStorage. There is no account backend and no secret data is required to run the application.
+- Type an answer and press **Check answer** or Enter.
+- Use **Hint** for the first letter; hinted answers earn fewer points.
+- In Word Scramble, click letters to build the answer and use Backspace when needed.
+- Use **Next**, **Finish**, and **Sign out** for clear session control.
 
-## Interaction update
-- Drag-and-drop block placement for mouse and touch input.
-- Click placement remains available as an accessible fallback.
+## Themes
 
-## Theme update
-- The interface intentionally supports only Dark and Light modes.
+Only **Light** and **Dark** themes are available.
 
-## Help update
-- Added How to play and About navigation pages.
+## Repository notes
+
+The application uses a private, unlicensed distribution model (`UNLICENSED`) and contains no credentials, API keys, or third-party proprietary data.

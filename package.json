@@ -1,6 +1,6 @@
 {
-  "name": "blockforge-block-puzzle-arcade",
-  "version": "5.0.0",
+  "name": "wordwise-knowledge-word-puzzle-arcade",
+  "version": "6.0.0",
   "private": true,
   "type": "module",
   "license": "UNLICENSED",
@@ -19,5 +19,5 @@
     "vite": "^5.1.6",
     "vitest": "^1.6.0"
   },
-  "description": "BlockForge is a focused block puzzle arcade with drag placement, line clearing, challenges, rankings, achievements and clear light/dark themes."
+  "description": "WordWise is a knowledge-focused word puzzle arcade with clue sprints, scrambles, daily play, learning notes, rankings and clear light/dark themes."
 }
